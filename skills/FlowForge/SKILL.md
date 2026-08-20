@@ -69,7 +69,7 @@ This deterministically checks: XML well-formedness, unique ids, dangling arrow r
 bash {skill_dir}/scripts/render.sh <file.drawio>   # writes a .png next to the file
 ```
 
-If the script reports draw.io is not installed, skip this step (the user can enable it once with `brew install --cask drawio`). Otherwise **Read the PNG and inspect it with fresh eyes**: text overflowing nodes, crowded regions, arrows colliding with nodes, color rhythm, overall balance. Fix and re-render until it looks right — this catches what rules can't.
+If the script reports draw.io is not installed, skip this step (the user can enable it once with `brew install --cask drawio` on macOS, or `winget install JGraph.Draw` on Windows). Otherwise **Read the PNG and inspect it with fresh eyes**: text overflowing nodes, crowded regions, arrows colliding with nodes, color rhythm, overall balance. Fix and re-render until it looks right — this catches what rules can't.
 
 ### Step 5: Save & Deliver
 
